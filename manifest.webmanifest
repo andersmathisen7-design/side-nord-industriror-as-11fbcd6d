@@ -1,0 +1,25 @@
+{
+  "name": "Nord Industrirør AS",
+  "short_name": "Nord",
+  "description": "Nord Industrirør er rørlegger- og sveiseverksted i Mo Industripark, Mo i Rana. Vi tar krevende rørarbeid og sveising for industrien.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c2410c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
